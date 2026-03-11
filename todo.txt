@@ -1,0 +1,6 @@
+create dotfiles repo
+copy git-prompt.sh
+make a bash_settings.sh + customization
+make install.sh
+
+oh my zsh/bash
